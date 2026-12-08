@@ -79,11 +79,53 @@
     "join_the_list": {
       "type": "join-the-list",
       "settings": {}
+    },
+    "featured_text_carousel": {
+      "type": "featured-text-carousel",
+      "blocks": {
+        "slide_1": {
+          "type": "slide",
+          "settings": {
+            "title": "New for Stride",
+            "text": ""
+          }
+        },
+        "slide_2": {
+          "type": "slide",
+          "settings": {
+            "title": "Shop the edit",
+            "text": ""
+          }
+        },
+        "slide_3": {
+          "type": "slide",
+          "settings": {
+            "title": "Explore more",
+            "text": ""
+          }
+        }
+      },
+      "block_order": [
+        "slide_1",
+        "slide_2",
+        "slide_3"
+      ],
+      "settings": {
+        "heading": "Featured",
+        "heading_size": "h2",
+        "carousel_label": "Featured text carousel",
+        "slides_desktop": 3,
+        "color_scheme": "scheme-1",
+        "full_width": false,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
     }
   },
   "order": [
     "image_banner",
     "featured_collection",
-    "join_the_list"
+    "join_the_list",
+    "featured_text_carousel"
   ]
 }
